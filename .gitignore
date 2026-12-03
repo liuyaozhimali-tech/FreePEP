@@ -1,2 +1,5 @@
 /build
 /dist
+/downloads
+__pycache__/
+/temp_pages

@@ -23,7 +23,7 @@ It offers both a **modern WebUI interface** and an **interactive command-line in
 ## ✨ Key Features
 
 - 🎯 **Dual Operation Modes**:
-  - **Modern WebUI Interface**: Fully responsive layout matching the official website's category hierarchy. Features one-click batch checkbox downloads, real-time progress bars, and a quick-open button for the download folder.
+  - **Modern WebUI Interface**: Fully responsive layout matching the official website's category hierarchy. Features one-click batch checkbox downloads, real-time progress bars, and a quick-open button for the download folder. Filter by download status (All / Downloaded / Not downloaded); downloaded textbooks are marked with "✅ Downloaded" and open directly in the browser by clicking the cover or the "View" button. If the download worker crashes, a "Restart downloads" button appears to resume the queue, automatically skipping textbooks that already exist locally.
   - **Interactive CLI Terminal**: Offers intuitive numeric menu navigation or direct command-line arguments (ideal for automation scripts and headless server environments).
 - 📦 **High-Resolution Page Fetching & PDF Compilation**: Automatically detects the exact page count of each textbook, downloads the original high-resolution JPG pages in batch, and compiles them into standard PDF files using Pillow.
 
